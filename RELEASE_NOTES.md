@@ -6,13 +6,13 @@
 
 | 文件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `蛋蛋助手绿色版.zip.part01` | 1,400,000,000 字节 | `D51184DB7CE8C8F643E5D5E472AA70BBCB7E9C013173C40A314629C7D290DC10` |
-| `蛋蛋助手绿色版.zip.part02` | 1,334,661,160 字节 | `C04F269532C7F4B3E05EEC08A92A4270126BB668D78C0B0E7B72718D5AC5BD9E` |
+| `dandanzhushou-green.zip.part01` | 1,400,000,000 字节 | `D51184DB7CE8C8F643E5D5E472AA70BBCB7E9C013173C40A314629C7D290DC10` |
+| `dandanzhushou-green.zip.part02` | 1,334,661,160 字节 | `C04F269532C7F4B3E05EEC08A92A4270126BB668D78C0B0E7B72718D5AC5BD9E` |
 
 合并（Windows 命令提示符）：
 
 ```bat
-copy /b 蛋蛋助手绿色版.zip.part01 + 蛋蛋助手绿色版.zip.part02 蛋蛋助手绿色版.zip
+copy /b dandanzhushou-green.zip.part01 + dandanzhushou-green.zip.part02 蛋蛋助手绿色版.zip
 ```
 
 合并后 ZIP 应为 **2,734,661,160 字节**，SHA-256：
@@ -26,6 +26,20 @@ copy /b 蛋蛋助手绿色版.zip.part01 + 蛋蛋助手绿色版.zip.part02 蛋�
 ```powershell
 Get-FileHash .\蛋蛋助手绿色版.zip -Algorithm SHA256
 ```
+
+## 桌面安装版
+
+| 文件 | 大小 | SHA-256 |
+| --- | --- | --- |
+| `dandanzhushou-Setup-x64.exe` | 237,849,583 字节 | `BAFB34945D47DED46A2302D0DFC0A0500D4AF441CB45EB5F6455F34050C92CD4` |
+
+双击按向导安装（默认装到 `%LOCALAPPDATA%\Programs\蛋蛋助手`，无需管理员）；也支持静默安装：
+
+```powershell
+.\dandanzhushou-Setup-x64.exe /VERYSILENT
+```
+
+该版本不内置离线模型与网页内核：网页功能使用系统 WebView2，本地大脑首次开启时在线下载模型。
 
 ## 使用
 
