@@ -1,0 +1,41 @@
+# 虚拟环境
+.venv/
+
+# 构建产物（可在本地重新生成）
+build/
+dist/
+dist_dbg/
+installer_output/
+submission/
+构建素材/
+*.spec
+
+# 绿色版与发布分卷（通过 Releases 分发，不进源码仓库）
+蛋蛋助手绿色版/
+蛋蛋助手绿色版.zip
+release_assets/
+
+# 缓存与日志
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+pytest_*.log
+
+# 本机运行数据与密钥
+用户数据/
+brain/
+*.key
+vault.dat
+key.protected
+alipay_secrets.enc
+
+# 临时文件与个人材料
+tmp_*.py
+verify_*.png
+.screenshots/
+.trae/
+.trae-html-share-packages/
+镜像专项测试原始数据.json
+蛋蛋助手-功能验证报告.html
+bug修复清单.html

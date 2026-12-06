@@ -1,0 +1,8 @@
+{
+  "_说明": "发布方预置接入凭据：普通用户开箱即可「一键接入」，无需自己注册开放平台。把本文件改名为 alipay_preset.json 并填入真实沙箱凭据后，随安装包分发（构建脚本会自动打进 exe 同目录）。注意：仅建议预置【沙箱】凭据用于演示/评测；生产凭据请让用户通过软件内「接入向导」自行填写。",
+  "app_id": "在此填写沙箱应用 APPID，例如 2021000122600000",
+  "private_key": "在此粘贴应用私钥（PKCS#8，裸 Base64 或 PEM 均可）",
+  "alipay_public_key": "在此粘贴支付宝公钥（沙箱应用可留空，但建议填写以启用验签）",
+  "gateway": "https://openapi.alipaydev.com/gateway.do",
+  "redirect_uri": "http://127.0.0.1:8765/alipay/callback"
+}

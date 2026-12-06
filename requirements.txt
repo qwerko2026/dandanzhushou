@@ -1,0 +1,20 @@
+# ===== 蛋蛋助手 运行依赖（Windows 优先，跨平台兼容）=====
+PySide6>=6.6.0            # GUI + 桌面自动化界面
+cryptography>=42.0.0      # AES-256-GCM 加密、X.509 自签证书(TLS 1.3)
+psutil>=5.9.0             # 进程枚举 / 应用关闭 / CPU 监控
+send2trash>=1.8.2         # 安全删除（移入回收站）
+fastapi>=0.110.0          # 开放 RESTful API
+uvicorn>=0.29.0           # ASGI 服务
+pydantic>=2.5.0           # API 数据校验
+python-multipart>=0.0.9   # 支付宝异步回调（application/x-www-form-urlencoded）表单解析
+pygetwindow>=0.0.9; sys_platform == "win32"  # Windows 窗口管理
+numpy>=1.26.0              # 屏幕形状检测（Sobel 边缘/积分图，三源融合之一）
+pypdf>=4.0.0              # PDF 账单文本提取（纯 Python，无系统依赖）
+
+# ===== 本地 AI 大脑（离线语义规划；无预编译 wheel 时需 Visual Studio Build Tools）=====
+llama-cpp-python>=0.2.63  # CPU 推理 Qwen2.5 GGUF；装好后在应用设置里开启本地大脑
+
+# ===== 开发/测试 =====
+pytest>=8.0.0
+requests>=2.31.0          # SDK 与自动化测试使用
+httpx>=0.27.0             # fastapi.testclient 测试客户端依赖

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=蛋蛋助手
+Name[en]=蛋蛋助手
+Comment=本地优先的桌面自动化助手
+Exec=/opt/蛋蛋助手/蛋蛋助手
+Icon=dandanzhushou
+Categories=Utility;Office;
+StartupWMClass=蛋蛋助手
+Terminal=false
